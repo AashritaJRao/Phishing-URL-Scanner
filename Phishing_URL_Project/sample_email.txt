@@ -1,0 +1,7 @@
+Hello,
+
+Please visit the following link to reset your password:
+https://malicious.example.com/reset
+
+Regards,
+Phisher
